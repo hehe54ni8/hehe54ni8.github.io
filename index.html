@@ -34,15 +34,22 @@
       font-weight: bold;
     }
     .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-      padding: 2rem;
+      padding: 2.5rem 1.5rem 1rem;
+      text-align: center;
+    }
+    .gallery a {
+      display: inline-block;
+      max-width: 100%;
+      outline-offset: 12px;
+      color: #674b33;
+      text-underline-offset: 0.25em;
     }
     .gallery img {
-      width: 100%;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto 1.5rem;
+      box-shadow: 0 0 0 10px white, 0 4px 12px 10px rgba(0,0,0,0.1);
     }
     .about {
       padding: 2rem;
@@ -70,11 +77,10 @@
   </nav>
 
   <section id="gallery" class="gallery">
-    <img src="images.jpeg" alt="油画作品1">
-    <img src="your-painting2.jpg" alt="油画作品2">
-    <img src="your-painting3.jpg" alt="油画作品3">
-    <img src="your-painting4.jpg" alt="油画作品4">
-    <!-- 可继续添加更多作品 -->
+    <a href="your-painting1.jpg" target="_blank" rel="noopener" title="在新标签页打开原图">
+      <img src="your-painting1.jpg" width="197" height="256" alt="浅色花瓶里盛开的红、黄、蓝、白色花朵">
+      查看原图
+    </a>
   </section>
 
   <section id="about" class="about">
